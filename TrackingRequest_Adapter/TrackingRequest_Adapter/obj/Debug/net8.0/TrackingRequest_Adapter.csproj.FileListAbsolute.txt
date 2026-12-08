@@ -1,0 +1,14 @@
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\6 раб\Прога\TrackingRequest_Adapter\TrackingRequest_Adapter\bin\Debug\net8.0\TrackingRequest_Adapter.exe
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\6 раб\Прога\TrackingRequest_Adapter\TrackingRequest_Adapter\bin\Debug\net8.0\TrackingRequest_Adapter.deps.json
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\6 раб\Прога\TrackingRequest_Adapter\TrackingRequest_Adapter\bin\Debug\net8.0\TrackingRequest_Adapter.runtimeconfig.json
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\6 раб\Прога\TrackingRequest_Adapter\TrackingRequest_Adapter\bin\Debug\net8.0\TrackingRequest_Adapter.dll
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\6 раб\Прога\TrackingRequest_Adapter\TrackingRequest_Adapter\bin\Debug\net8.0\TrackingRequest_Adapter.pdb
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\6 раб\Прога\TrackingRequest_Adapter\TrackingRequest_Adapter\obj\Debug\net8.0\TrackingRequest_Adapter.GeneratedMSBuildEditorConfig.editorconfig
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\6 раб\Прога\TrackingRequest_Adapter\TrackingRequest_Adapter\obj\Debug\net8.0\TrackingRequest_Adapter.AssemblyInfoInputs.cache
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\6 раб\Прога\TrackingRequest_Adapter\TrackingRequest_Adapter\obj\Debug\net8.0\TrackingRequest_Adapter.AssemblyInfo.cs
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\6 раб\Прога\TrackingRequest_Adapter\TrackingRequest_Adapter\obj\Debug\net8.0\TrackingRequest_Adapter.csproj.CoreCompileInputs.cache
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\6 раб\Прога\TrackingRequest_Adapter\TrackingRequest_Adapter\obj\Debug\net8.0\TrackingRequest_Adapter.dll
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\6 раб\Прога\TrackingRequest_Adapter\TrackingRequest_Adapter\obj\Debug\net8.0\refint\TrackingRequest_Adapter.dll
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\6 раб\Прога\TrackingRequest_Adapter\TrackingRequest_Adapter\obj\Debug\net8.0\TrackingRequest_Adapter.pdb
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\6 раб\Прога\TrackingRequest_Adapter\TrackingRequest_Adapter\obj\Debug\net8.0\TrackingRequest_Adapter.genruntimeconfig.cache
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\6 раб\Прога\TrackingRequest_Adapter\TrackingRequest_Adapter\obj\Debug\net8.0\ref\TrackingRequest_Adapter.dll
