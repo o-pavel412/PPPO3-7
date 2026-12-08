@@ -1,0 +1,14 @@
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\4 раб\2 прог\TrackingRequest_SOLID2\TrackingRequest_SOLID2\bin\Debug\net8.0\TrackingRequest_SOLID2.exe
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\4 раб\2 прог\TrackingRequest_SOLID2\TrackingRequest_SOLID2\bin\Debug\net8.0\TrackingRequest_SOLID2.deps.json
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\4 раб\2 прог\TrackingRequest_SOLID2\TrackingRequest_SOLID2\bin\Debug\net8.0\TrackingRequest_SOLID2.runtimeconfig.json
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\4 раб\2 прог\TrackingRequest_SOLID2\TrackingRequest_SOLID2\bin\Debug\net8.0\TrackingRequest_SOLID2.dll
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\4 раб\2 прог\TrackingRequest_SOLID2\TrackingRequest_SOLID2\bin\Debug\net8.0\TrackingRequest_SOLID2.pdb
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\4 раб\2 прог\TrackingRequest_SOLID2\TrackingRequest_SOLID2\obj\Debug\net8.0\TrackingRequest_SOLID2.GeneratedMSBuildEditorConfig.editorconfig
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\4 раб\2 прог\TrackingRequest_SOLID2\TrackingRequest_SOLID2\obj\Debug\net8.0\TrackingRequest_SOLID2.AssemblyInfoInputs.cache
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\4 раб\2 прог\TrackingRequest_SOLID2\TrackingRequest_SOLID2\obj\Debug\net8.0\TrackingRequest_SOLID2.AssemblyInfo.cs
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\4 раб\2 прог\TrackingRequest_SOLID2\TrackingRequest_SOLID2\obj\Debug\net8.0\TrackingRequest_SOLID2.csproj.CoreCompileInputs.cache
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\4 раб\2 прог\TrackingRequest_SOLID2\TrackingRequest_SOLID2\obj\Debug\net8.0\TrackingRequest_SOLID2.dll
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\4 раб\2 прог\TrackingRequest_SOLID2\TrackingRequest_SOLID2\obj\Debug\net8.0\refint\TrackingRequest_SOLID2.dll
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\4 раб\2 прог\TrackingRequest_SOLID2\TrackingRequest_SOLID2\obj\Debug\net8.0\TrackingRequest_SOLID2.pdb
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\4 раб\2 прог\TrackingRequest_SOLID2\TrackingRequest_SOLID2\obj\Debug\net8.0\TrackingRequest_SOLID2.genruntimeconfig.cache
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\4 раб\2 прог\TrackingRequest_SOLID2\TrackingRequest_SOLID2\obj\Debug\net8.0\ref\TrackingRequest_SOLID2.dll

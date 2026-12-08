@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "TrackingRequest_SOLID2/1.0.0": {
+        "runtime": {
+          "TrackingRequest_SOLID2.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "TrackingRequest_SOLID2/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

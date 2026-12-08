@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36119.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TrackingRequest_beginner", "TrackingRequest_beginner\TrackingRequest_beginner.csproj", "{8764B0B6-9C75-49E9-B02F-D3354AB88FA2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8764B0B6-9C75-49E9-B02F-D3354AB88FA2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8764B0B6-9C75-49E9-B02F-D3354AB88FA2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8764B0B6-9C75-49E9-B02F-D3354AB88FA2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8764B0B6-9C75-49E9-B02F-D3354AB88FA2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A5377BF6-F66A-4205-88C8-17BAA4D716B6}
+	EndGlobalSection
+EndGlobal
