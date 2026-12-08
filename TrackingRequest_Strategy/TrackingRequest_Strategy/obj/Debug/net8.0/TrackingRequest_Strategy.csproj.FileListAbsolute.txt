@@ -1,0 +1,14 @@
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\7 раб\Прога\TrackingRequest_Strategy\TrackingRequest_Strategy\bin\Debug\net8.0\TrackingRequest_Strategy.exe
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\7 раб\Прога\TrackingRequest_Strategy\TrackingRequest_Strategy\bin\Debug\net8.0\TrackingRequest_Strategy.deps.json
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\7 раб\Прога\TrackingRequest_Strategy\TrackingRequest_Strategy\bin\Debug\net8.0\TrackingRequest_Strategy.runtimeconfig.json
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\7 раб\Прога\TrackingRequest_Strategy\TrackingRequest_Strategy\bin\Debug\net8.0\TrackingRequest_Strategy.dll
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\7 раб\Прога\TrackingRequest_Strategy\TrackingRequest_Strategy\bin\Debug\net8.0\TrackingRequest_Strategy.pdb
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\7 раб\Прога\TrackingRequest_Strategy\TrackingRequest_Strategy\obj\Debug\net8.0\TrackingRequest_Strategy.GeneratedMSBuildEditorConfig.editorconfig
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\7 раб\Прога\TrackingRequest_Strategy\TrackingRequest_Strategy\obj\Debug\net8.0\TrackingRequest_Strategy.AssemblyInfoInputs.cache
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\7 раб\Прога\TrackingRequest_Strategy\TrackingRequest_Strategy\obj\Debug\net8.0\TrackingRequest_Strategy.AssemblyInfo.cs
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\7 раб\Прога\TrackingRequest_Strategy\TrackingRequest_Strategy\obj\Debug\net8.0\TrackingRequest_Strategy.csproj.CoreCompileInputs.cache
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\7 раб\Прога\TrackingRequest_Strategy\TrackingRequest_Strategy\obj\Debug\net8.0\TrackingRequest_Strategy.dll
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\7 раб\Прога\TrackingRequest_Strategy\TrackingRequest_Strategy\obj\Debug\net8.0\refint\TrackingRequest_Strategy.dll
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\7 раб\Прога\TrackingRequest_Strategy\TrackingRequest_Strategy\obj\Debug\net8.0\TrackingRequest_Strategy.pdb
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\7 раб\Прога\TrackingRequest_Strategy\TrackingRequest_Strategy\obj\Debug\net8.0\TrackingRequest_Strategy.genruntimeconfig.cache
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\7 раб\Прога\TrackingRequest_Strategy\TrackingRequest_Strategy\obj\Debug\net8.0\ref\TrackingRequest_Strategy.dll
