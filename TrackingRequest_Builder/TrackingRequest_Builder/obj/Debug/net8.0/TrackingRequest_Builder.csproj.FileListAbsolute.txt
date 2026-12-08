@@ -1,0 +1,14 @@
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\5 раб\Прога\TrackingRequest_Builder\TrackingRequest_Builder\bin\Debug\net8.0\TrackingRequest_Builder.exe
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\5 раб\Прога\TrackingRequest_Builder\TrackingRequest_Builder\bin\Debug\net8.0\TrackingRequest_Builder.deps.json
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\5 раб\Прога\TrackingRequest_Builder\TrackingRequest_Builder\bin\Debug\net8.0\TrackingRequest_Builder.runtimeconfig.json
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\5 раб\Прога\TrackingRequest_Builder\TrackingRequest_Builder\bin\Debug\net8.0\TrackingRequest_Builder.dll
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\5 раб\Прога\TrackingRequest_Builder\TrackingRequest_Builder\bin\Debug\net8.0\TrackingRequest_Builder.pdb
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\5 раб\Прога\TrackingRequest_Builder\TrackingRequest_Builder\obj\Debug\net8.0\TrackingRequest_Builder.GeneratedMSBuildEditorConfig.editorconfig
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\5 раб\Прога\TrackingRequest_Builder\TrackingRequest_Builder\obj\Debug\net8.0\TrackingRequest_Builder.AssemblyInfoInputs.cache
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\5 раб\Прога\TrackingRequest_Builder\TrackingRequest_Builder\obj\Debug\net8.0\TrackingRequest_Builder.AssemblyInfo.cs
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\5 раб\Прога\TrackingRequest_Builder\TrackingRequest_Builder\obj\Debug\net8.0\TrackingRequest_Builder.csproj.CoreCompileInputs.cache
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\5 раб\Прога\TrackingRequest_Builder\TrackingRequest_Builder\obj\Debug\net8.0\TrackingRequest_Builder.dll
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\5 раб\Прога\TrackingRequest_Builder\TrackingRequest_Builder\obj\Debug\net8.0\refint\TrackingRequest_Builder.dll
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\5 раб\Прога\TrackingRequest_Builder\TrackingRequest_Builder\obj\Debug\net8.0\TrackingRequest_Builder.pdb
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\5 раб\Прога\TrackingRequest_Builder\TrackingRequest_Builder\obj\Debug\net8.0\TrackingRequest_Builder.genruntimeconfig.cache
+F:\Учат в универе)\7 семестр\Паттерны проектирования программного обеспечения\5 раб\Прога\TrackingRequest_Builder\TrackingRequest_Builder\obj\Debug\net8.0\ref\TrackingRequest_Builder.dll
